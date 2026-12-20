@@ -1,0 +1,1 @@
+# Simula-o-de-Ransomware-e-Keylogger-em-Python
